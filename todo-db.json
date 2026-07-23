@@ -1,0 +1,14 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "text": "백엔드 과제",
+      "checked": true
+    },
+    {
+      "id": 2,
+      "text": "웹프 시험공부",
+      "checked": false
+    }
+  ]
+}

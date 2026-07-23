@@ -3,8 +3,8 @@
   display: flex;
   align-items: center; // 세로 중앙 정렬
 
-  &:nth-child(even){ //짝수 요소
-    background-color: #f8f9fa;
+  &.even {
+    background: #f8f9fa;
   }
 
   .checkbox {
