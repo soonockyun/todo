@@ -23,11 +23,22 @@ function TodoInput({onInput}) {
   //   [value]
   // )
 
+  const onChange = (e) => {
+    setValue(e.target.value)
+  }
+  
+  const onSubmit = (e) => {
+    onInput(value);
+    setValue("");
+    e.preventDefault(); //새로고침을 막아줌
+  }
+
   return (
-    <form className="TodoInput">
+    <form className="TodoInput" onSubmit={onSubmit}>
       <input 
         placeholder="할 일을 입력하세요" 
         value={value}
+        onChange={onChange}
       />
       <button type="submit">
         <MdAdd />

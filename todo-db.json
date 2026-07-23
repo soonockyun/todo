@@ -9,6 +9,21 @@
       "id": 2,
       "text": "웹프 시험공부",
       "checked": false
+    },
+    {
+      "text": "SDFSDF",
+      "checked": false,
+      "id": 3
+    },
+    {
+      "text": "GHdfdsf",
+      "checked": true,
+      "id": 4
+    },
+    {
+      "text": "fgdfgfdg",
+      "checked": false,
+      "id": 5
     }
   ]
 }
